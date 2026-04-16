@@ -1,0 +1,20 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights (too large for GitHub)
+best_model.pt
+
+# Word document (keep PDF only)
+Report.docx
+
+# Images for demo (local only)
+Images for demo/
+
+# Kaggle results (local only)
+Kaggle results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
